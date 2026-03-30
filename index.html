@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web 方向研究</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        header p { font-size: 1.1rem; opacity: 0.9; }
+        .container { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-2px); }
+        .card h2 { color: #667eea; margin-bottom: 12px; }
+        .card p { margin-bottom: 8px; }
+        .tag {
+            display: inline-block;
+            background: #eef;
+            color: #667eea;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 4px 4px 4px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web 方向研究</h1>
+        <p>探索前沿 Web 技术与互动应用</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>360 全景展示</h2>
+            <p>身临其境的体验方式，适用于汽车内饰360演示、房屋装修360演示、全景互动游戏等场景。</p>
+            <p>使用 KRPano 工具生成 web 版本，支持 Flash 与 HTML5。</p>
+            <span class="tag">CSS 3D Transforms</span>
+            <span class="tag">WebGL</span>
+            <span class="tag">KRPano</span>
+        </div>
+        <div class="card">
+            <h2>HTML5 WebSocket</h2>
+            <p>快速高效的服务器主动推送技术，适用于照片墙、用户手机与现场大屏幕互动等场景。</p>
+            <p>通过 Socket 方式将数据提交到浏览器，实现实时无刷新显示。</p>
+            <span class="tag">WebSocket</span>
+            <span class="tag">WebRTC</span>
+            <span class="tag">实时协作</span>
+        </div>
+        <div class="card">
+            <h2>Kinect for Web App</h2>
+            <p>通过动作捕捉技术，结合虚拟和现实，无缝互动。</p>
+            <p>适用于线下结合虚拟和真实场景的互动游戏、3D立体试衣镜等。</p>
+            <span class="tag">Kinect SDK</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">体感交互</span>
+        </div>
+    </div>
+    <footer>
+        &copy; 2026 Web 方向研究 | GitHub 连接测试页面
+    </footer>
+</body>
+</html>
