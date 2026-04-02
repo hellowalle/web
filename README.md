@@ -1,47 +1,65 @@
-web
-===
+# Tank Battle
 
-web方向研究
------------------------------------
+FC 风格 2D 坦克大战，基于 Phaser 3 + TypeScript + Vite 构建。
 
+## 技术栈
 
-### 360全景展示
-* 示列地址: http://www.arhome.cn/vtour195/
+- **引擎**: Phaser 3
+- **语言**: TypeScript
+- **构建**: Vite
+- **单元测试**: Vitest
+- **E2E 测试**: Playwright
+- **代码规范**: ESLint + Prettier
 
-* 优点: 身临其境的体验方式
+## 项目结构
 
-* 应用场景: 汽车内饰360演示, 房屋装修360演示, 全景互动游戏等等.
+```
+src/
+├── scenes/     # Phaser 场景 (Boot / Menu / Game / Result)
+├── entities/   # 游戏实体 (坦克、子弹、砖块等)
+├── systems/    # 游戏系统 (碰撞、AI、关卡管理等)
+├── maps/       # 地图数据与关卡配置
+├── utils/      # 通用工具函数
+└── main.ts     # 入口文件
+tests/
+├── unit/       # Vitest 单元测试
+└── e2e/        # Playwright E2E 测试
+```
 
-* 实现方法: 拍摄全景照片, 使用KRPano提供的工具生成web版本, 支持flash与html5
+## 快速开始
 
-* 研究方向: html5 CSS 3D Transforms, WebGL
+```bash
+# 安装依赖
+npm install
 
+# 启动开发服务器
+npm run dev
 
-### Html5 Websocket
-* 示列地址: http://kimi.imagchina.com/welab/apps/photowall/pc?photowall_id=522d40895c02e67815000002
+# 构建生产版本
+npm run build
+```
 
-    (添加微信公众帐号"入厕宝", 发送照片, 照片会自动同步到上面的地址中)
+## 测试
 
-* 优点: 快速高效的服务器主动推送技术
+```bash
+# 运行单元测试
+npm test
 
-* 应用场景: 照片墙, 用户手机与现场大屏幕互动
+# 运行 E2E 测试 (需先安装 Playwright 浏览器: npx playwright install)
+npm run test:e2e
 
-* 实现方法: 接收用户上传的照片, 通过socket方式将数据提交到大屏幕的浏览器, 实现实时无刷新显示.
+# 代码检查
+npm run lint
+```
 
-* 研究方向: 通过WebSocket实现多人实时协作, WebRTC, 发掘新的互动创意玩法.
+## 当前状态
 
+这是项目骨架阶段，包含：
+- 4 个场景的最简流转：Boot → Menu → Game → Result → Menu
+- 方向键控制的矩形占位坦克
+- 5 秒后自动结束游戏进入结算
 
-### kinect for web app
-* 示列地址: http://v.youku.com/v_show/id_XNTU0MzU5MTU2.html
+## 操作说明
 
-* 优点: 通过动作捕捉技术, 结合虚拟和现实, 无缝互动.
-
-* 应用场景: 线下结合虚拟和真实场景的互动游戏, 3D立体试衣镜等等 
-
-* 实现方法: 摄像头捕捉用户动作, kinect sdk将动作处理为数据, 数据结合应用场景实现互动.
-
-* 研究方向: 用html5和js将场景放到浏览器上, 支持线上互动, 线下与线上结合.
-
-     
-    
-    
+- **Enter**: 在菜单/结算页面确认
+- **方向键**: 在游戏中移动坦克
